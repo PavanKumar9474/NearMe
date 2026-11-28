@@ -1,7 +1,6 @@
 <div align="center">
 
 # 📍 NearMe
-
 ### Discover Places, Services & Businesses Near You
 <p>
   A location-based web application that helps users discover
