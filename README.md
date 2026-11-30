@@ -9,7 +9,6 @@
 </p>
 
 <br/>
-
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 ![React](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
